@@ -67,7 +67,7 @@
     justify-content: right;
     gap: 15px;
     padding: 0 10px;
-    height: 100%;
+    /* height: 100%; */
 }
 
 .records-list-item:not(.to-move) .records-list-item__left:hover,
@@ -82,6 +82,12 @@
     display: flex;
     justify-content: center;
     align-items: center;
+
+    &.lf {
+        flex-direction: column;
+        text-align: center;
+    }
+
     /* flex-direction: column;
     align-items: start;
     justify-content: center; */
@@ -103,7 +109,8 @@
 }
 
 .records-list-item__infobox .records-list-item__value {
-    margin-left: 8px;
+    /* margin-left: 8px; */
+    font-size: 15px;
     font-weight: bold;
 }
 
@@ -288,12 +295,16 @@
         height: 400px;
     }
 
+    .records-list-item__infobox {
+        width: max-content;
+    }
+
     .records-list-item__left {
-        width: 30%;
+        flex-grow: 1;
     }
 
     .records-list-item__right {
-        width: 70%;
+        width: 50%;
     }
 
 }
